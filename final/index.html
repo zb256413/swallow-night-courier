@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#0e2931"><title>檐下密递 · 夜渡四关</title>
+<link href="seal.svg" rel="icon"><link href="river.css" rel="stylesheet">
+</head>
+<body>
+<svg width="0" height="0" class="glyphs" aria-hidden="true"><defs><symbol id="ihelp" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M8.8 9a3.3 3.3 0 1 1 4.7 3c-1.1.5-1.5 1.1-1.5 2.2M12 17v.1"/></symbol><symbol id="iback" viewBox="0 0 24 24"><path d="M9 5 3 11l6 6M3 11h10q6 0 7 7"/></symbol><symbol id="ireset" viewBox="0 0 24 24"><path d="M4 8a9 9 0 1 1 0 8M4 3v6h6"/></symbol><symbol id="ilens" viewBox="0 0 24 24"><path d="M2 12C5 7 8 5 12 5s7 2 10 7c-3 5-6 7-10 7s-7-2-10-7Z"/><circle cx="12" cy="12" r="3.3"/></symbol><symbol id="imoon" viewBox="0 0 24 24"><path d="M20.5 14A9 9 0 1 1 10 3.1 8 8 0 0 0 20.5 14ZM17 3v5m-2.5-2.5h5"/></symbol><symbol id="istep" viewBox="0 0 24 24"><path d="M5 2c3-.6 5 3 4.8 6l-.4 4-5-.3C2 8 1 3 5 2ZM5 15l4.4.2c.5 4-4.3 4.5-4.4-.2ZM18 6c-2.4-1-4 2-4.5 4v5l5 .2C21 11 21 7 18 6ZM13.5 18l4.4.2c-.2 4.5-5 4.5-4.4-.2Z"/></symbol><symbol id="idash" viewBox="0 0 24 24"><path d="m5 5 7 7-7 7M13 5l7 7-7 7"/></symbol><symbol id="ibird" viewBox="0 0 24 24"><path d="M2 5l8 4L21 2l-2 7 4-1-6 5-3 6-2-4-6 7 1-6-5 1 6-5zM12 11l8-8"/></symbol><symbol id="iwait" viewBox="0 0 24 24"><path d="M6 3h12M6 21h12M8 3v4c0 3 8 7 8 10v4M16 3v4c0 3-8 7-8 10v4M10 17h4"/></symbol><symbol id="imark" viewBox="0 0 24 24"><path d="m12 2 9 10-9 10L3 12 12 2ZM12 7l4 5-4 5-4-5Z"/></symbol><symbol id="igate" viewBox="0 0 24 24"><path d="M2 4q10 3 20 0M4 9h16M7 6v15M17 6v15M10 6v3M14 6v3M4 20h5M15 20h5"/></symbol><symbol id="ilock" viewBox="0 0 24 24"><rect x="5" y="10" width="14" height="11" rx="2"/><path d="M8 10V7a4 4 0 0 1 8 0v3M12 14v3"/></symbol><symbol id="iclose" viewBox="0 0 24 24"><path d="m5 5 14 14M19 5 5 19"/></symbol><symbol id="inext" viewBox="0 0 24 24"><path d="M3 12h18M14 5l7 7-7 7"/></symbol><symbol id="isound" viewBox="0 0 24 24"><path d="M3 14h4l5 4V6l-5 4H3v4ZM16 8q4 4 0 8M19 5q6 7 0 14"/></symbol></defs></svg>
+<div id="app">
+<header class="mast">
+ <div class="wordmark"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none"><rect x="2" y="2" width="60" height="60" rx="15" fill="#B73627"/><rect x="5" y="5" width="54" height="54" rx="12" stroke="#FFDFAB" stroke-width="1.4"/><path d="M11 23l18 6L49 12l-5 15 10-2-12 8-6 12-4-8-9 13 1-12-11 5 12-11z" fill="#FFE4AF"/><path d="M31 31L48 14M30 33l6 11" stroke="#AE3828" stroke-width="1.6"/><circle cx="20" cy="17" r="4" fill="#FFD083"/></svg><div><h1>檐下密递</h1><small>NIGHT COURIER</small></div></div>
+ <nav id="chapters" aria-label="已抵达的驿站"></nav>
+ <div class="tools"><button type="button" id="still" aria-label="静景" title="静景"><svg class="ic" aria-hidden="true"><use href="#imoon"/></svg><span>静景</span></button><button type="button" id="guide" aria-label="玩法" title="玩法 (H)"><svg class="ic" aria-hidden="true"><use href="#ihelp"/></svg><span>玩法</span><kbd>H</kbd></button></div>
+</header>
+<main>
+ <div id="scene">
+   <div class="cap"><span>水城舆图</span><span class="brass"></span><button id="read" type="button" aria-label="查看标记" aria-pressed="false"><svg class="ic" aria-hidden="true"><use href="#ilens"/></svg><span>标记</span><kbd>V</kbd></button></div>
+   <div id="view" tabindex="0" role="application" aria-label="潜行地图。方向键移动，F 投纸燕，空格等待，H 打开玩法">
+     <canvas class="surface" aria-hidden="true"></canvas><canvas class="marks" aria-hidden="true"></canvas>
+   </div>
+   <div id="keyline"><span><b class="diamond"></b>驿印</span><span><b class="danger"></b><span id="legend-zone">警戒区</span></span><span hidden id="legend-mirror"><b class="mirror"></b>铜镜</span><span><b class="leaf"></b>青帘</span><span><b class="echo"></b>响板</span><span><svg class="ic" aria-hidden="true"><use href="#igate"/></svg>水门</span></div>
+ </div>
+ <aside id="ledger">
+   <section class="paper">
+     <div class="briefhead"><span id="letter">初更</span><i></i><span id="clock"></span></div>
+     <h2 id="name"></h2>
+     <p id="story"></p>
+     <div id="tasks"></div>
+     <div class="inkscene" aria-hidden="true">
+       <svg viewBox="0 0 330 66" preserveAspectRatio="none">
+       <circle cx="271" cy="26" r="19" fill="#d9532c"/>
+       <path d="M0 36l23-9 15 6 37-18 25 18 30-9 20 10 25-11 25 20 34-15 18 10 26-5 31-18 21 14v37H0Z" fill="#aea576"/>
+       <path d="M0 49q38-13 69-7q76 17 132-3q41-4 62 4q29 8 67-7v30H0Z" fill="#61756d"/>
+       <path d="M0 45l31 6 3-12-5-2 9-3v-5l-6-3 10-4 6-7 7 7 10 4-6 3v5l9 3-5 2 1 13 14 4q79 2 107-3q61 3 92-6l11-3 4-18 8-10 6 12-3 6 10 3-3 7 20 1v21H0Z" fill="#1f4641"/>
+       <path d="M84 38q5-17 14-16q-13-3-15 5q-8-8-17-6q12 5 18 17M130 19q2-10 9-12q-8 0-10 5q-5-4-10-3Z" fill="#354c45"/>
+       <path d="M122 53q20-1 39 0m66-4h33m-94 7h21m60-1h26" stroke="#eee3bb" fill="none" stroke-width="1.6"/>
+       </svg>
+     </div>
+   </section>
+   <section class="pulse" aria-live="polite" aria-atomic="true">
+     <div class="threat"><svg class="ic" aria-hidden="true"><use href="#ilens"/></svg> <strong id="heat"></strong><div id="eyes" aria-hidden="true"><b></b><b></b><b></b></div><span id="left"></span></div>
+     <p id="feed"></p>
+   </section>
+   <div class="actions"><button type="button" id="undo" aria-label="撤回" title="撤回 (Z)"><svg class="ic" aria-hidden="true"><use href="#iback"/></svg><span>撤回</span><kbd>Z</kbd></button><button type="button" id="reset" aria-label="重走" title="重走 (R)"><svg class="ic" aria-hidden="true"><use href="#ireset"/></svg><span>重走</span><kbd>R</kbd></button></div>
+ </aside>
+</main>
+<footer>
+ <div class="ways"><button type="button" id="step" aria-label="静步" title="静步 (1)"><svg class="ic" aria-hidden="true"><use href="#istep"/></svg><span>静步</span><kbd>1</kbd></button><button type="button" id="rush" aria-label="疾行" title="疾行 (2)"><svg class="ic" aria-hidden="true"><use href="#idash"/></svg><span>疾行</span><kbd>2</kbd></button><button type="button" id="bird" aria-label="纸燕" title="纸燕 (F)"><svg class="ic" aria-hidden="true"><use href="#ibird"/></svg><span>纸燕</span><kbd>F</kbd></button><button type="button" id="wait" aria-label="等一拍" title="等一拍 (空格)"><svg class="ic" aria-hidden="true"><use href="#iwait"/></svg><span>等一拍</span><kbd>空格</kbd></button></div>
+ <div class="hint" id="hint"></div>
+</footer>
+</div>
+<dialog id="manual" aria-labelledby="guideTitle">
+ <form method="dialog" class="closer"><button aria-label="关闭玩法"><svg class="ic" aria-hidden="true"><use href="#iclose"/></svg></button></form>
+ <p class="eyebrow">夜 行 手 札</p><h2 id="guideTitle">怎样安全送达</h2>
+ <p>取齐金色驿印，走到水门。你不行动，时间就不走。每次走、疾行、扔纸燕或等待只过一拍。</p>
+ <dl>
+ <dt><svg class="ic" aria-hidden="true"><use href="#istep"/></svg> 走一格</dt><dd>点脚边的浅色箭头，或用方向键、WASD。静步踩木响板也会惊动三格内的守卫。</dd>
+ <dt><svg class="ic" aria-hidden="true"><use href="#idash"/></svg> 走两格</dt><dd>按 2 或点疾行，再选方向。也可按住 Shift 加方向。两格都要畅通，落点发出四格声音。</dd>
+ <dt><svg class="ic" aria-hidden="true"><use href="#ibird"/></svg> 引开守卫</dt><dd>按 F，四格内点亮的圆点可以落脚。键盘用方向键选格，回车投掷。声音沿通路传五格，能绕墙。守卫到声源后找两拍，再回原岗。</dd>
+ <dt><svg class="ic" aria-hidden="true"><use href="#iwait"/></svg> 等一拍</dt><dd>空格等待。守卫移动，铜镜灯顺时针转向。按 V 看标记，鼠标移到目标格可预估下一拍。触屏点眼睛后，先点格预览，再点同格执行。点自己也能等。</dd>
+ <dt><svg class="ic" aria-hidden="true"><use href="#ilens"/></svg> 躲开视线</dt><dd>巡卫看前三格，铜镜看前四格，白色箭头是朝向。房屋、木箱、关闸挡光。进青帘能避开远目，贴身仍会被发现。进红色巡卫区、橙色镜灯区或在换岗后暴露，行迹加一，安全一拍减一。行迹满三、撞到守卫或用完时间都会失手。</dd>
+ <dt><svg class="ic" aria-hidden="true"><use href="#igate"/></svg> 开闸与评价</dt><dd>踩铜钮开闸，全部驿印送达得一枚星印。未曾暴露、最多用一只纸燕各加一枚。可随时撤回或重走。</dd>
+ </dl>
+ <p id="safe"></p>
+ <form method="dialog"><button class="go">返回水城 <svg class="ic" aria-hidden="true"><use href="#inext"/></svg></button></form>
+</dialog>
+<dialog id="finish" aria-labelledby="result">
+ <div class="postprint"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none"><rect x="2" y="2" width="60" height="60" rx="15" fill="#B73627"/><rect x="5" y="5" width="54" height="54" rx="12" stroke="#FFDFAB" stroke-width="1.4"/><path d="M11 23l18 6L49 12l-5 15 10-2-12 8-6 12-4-8-9 13 1-12-11 5 12-11z" fill="#FFE4AF"/><path d="M31 31L48 14M30 33l6 11" stroke="#AE3828" stroke-width="1.6"/><circle cx="20" cy="17" r="4" fill="#FFD083"/></svg></div>
+ <p class="eyebrow" id="sign"></p><h2 id="result"></h2><p id="caption"></p><p id="rating"></p>
+ <div class="ways ends"><button type="button" id="revise" aria-label="撤回" title="撤回"><svg class="ic" aria-hidden="true"><use href="#iback"/></svg><span>撤回</span></button><button type="button" id="again" aria-label="重走" title="重走"><svg class="ic" aria-hidden="true"><use href="#ireset"/></svg><span>重走</span></button><button class="go" id="travel"><span>下一站</span><svg class="ic" aria-hidden="true"><use href="#inext"/></svg></button></div>
+</dialog>
+<noscript>需要开启 JavaScript 才能点亮水城。</noscript>
+<script type="module" src="night.mjs"></script>
+</body></html>

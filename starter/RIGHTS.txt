@@ -1,0 +1,11 @@
+檐下密递 · 起始材料与许可
+
+本题由 PaperGrid AI Studio 采用 OpenAI 编程代理辅助制作。街巷、故事、图标、人物、道具、地图和参数均为本题虚构或程序构造。未导入游戏素材包、真实用户数据、账号、录音或商业字体。系统字体由运行设备提供。
+
+发单方、受托解题人和验收人员可以保存、复制、运行和修改起始材料以作答与评测。按平台条款，在悬赏款支付后，交付方可转让的成果权利归发单方，交付方不另保留。交付方授权发单方及其合法授权对象在其有权授予且适用条款允许的范围内标注、改写、加工、分发、制作衍生题和用于 AI 模型训练、微调、测试与评测。AI 辅助产出不得用于开发与 OpenAI 竞争的模型。既有第三方组件遵循各自许可。
+
+three 下两个程序文件来自 Three.js 0.180.0 原版发行包。保留 three/MIT.txt 全文和原作者声明。Copyright © 2010-2025 three.js authors。
+https://registry.npmjs.org/three/-/three-0.180.0.tgz
+https://clawhunt.store/legal
+https://openai.com/policies/terms-of-use/
+https://openai.com/policies/service-terms/

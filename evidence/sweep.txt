@@ -1,0 +1,30 @@
+> node tests/design/search.mjs all 0 250 quiet earlier
+START 0 14 24 14
+{"id":0,"moves":["w0","d1","w0","w0",".",".","w2","w2","w1","d1","d1","d1","w0","d0","d0","w3"],"beats":16,"seen":0,"darts":0,"stars":3}
+START 1 19 32 12
+{"id":1,"moves":["w1","d0","d3","d0","d0","d1","d3","d2","d1","d1","d1","d0","w0","w1","w1","w2","d1","d2",".",".","w2","w2","w0","w0","d0"],"beats":25,"seen":0,"darts":0,"stars":3}
+START 2 33 34 33
+null
+START 3 33 41 33
+null
+
+> node tests/design/search.mjs all 1 255 quiet earlier
+START 0 14 24 14
+{"id":0,"moves":["w0","d1","d0",".",".","f71","w1","w0","w0","w1","d1","w0","d1"],"beats":13,"seen":0,"darts":1,"stars":3}
+START 1 19 32 12
+{"id":1,"moves":["w1","d0","d3","d0","d0","d1","d3","d2","d1","d1","d1",".","f6","w2","d1","w2","d1","d0",".","d0"],"beats":20,"seen":0,"darts":1,"stars":3}
+START 2 33 34 33
+null
+START 3 33 41 33
+null
+
+> node tests/design/search.mjs all 1 570 quiet
+START 0 14 24 14
+{"id":0,"moves":["w0","d1","d0",".",".","f71","w1","w0","w0","w1","d1","w0","d1"],"beats":13,"seen":0,"darts":1,"stars":3}
+START 1 19 32 12
+{"id":1,"moves":["w1","d0","d3","d0","d0","d1","d3","d2","d1","d1","d1",".","f6","w2","d1","w2","d1","d0",".","d0"],"beats":20,"seen":0,"darts":1,"stars":3}
+START 2 33 42 32
+{"id":2,"moves":["w3","d0","w0",".","f117","w1","w1","d0","d3","w0","w0","d1","d2","d2",".","d1","d1","w2","w0",".","w2","d1",".","w1","w1","d1","d3",".","d3","d0","d0",".",".","d0","d1","w1","w2"],"beats":37,"seen":0,"darts":1,"stars":3}
+START 3 33 50 26
+{"id":3,"moves":["w3","d0","w0","f28","w1","d0","w1","d0","w0","d2","w2","d2","d2","w2","d1","w0",".","d2","d1","d0","w1","d0","d3","w3","d2","d2","d0","w2","w2","w1","d1","w0","d0","d1","d1","w1","w0",".",".","d0","w3","w0","w0","w0","w1"],"beats":45,"seen":0,"darts":1,"stars":3}
+

@@ -1,0 +1,55 @@
+> node --version
+v24.19.0
+
+> node bundle.mjs --check
+OK offline single HTML · 823822 bytes · SHA256 4ff1cf9ec30fbb745acd2d021aac2348c1cdaceaf5ddb0cff49eaefc035bc776
+
+> node tests/check.mjs
+OK 21 rule groups · 115 forward · 115 undo · 2362 legal previews
+
+> node tests/geometry.mjs
+OK independent oracle · 94402 lines · 282756 fields of view · 496648 sound distances
+
+> node tests/mutate.mjs
+detected corner · R07 corners, closed gates and curtains
+detected hearing edge · R05 sound takes a bend, threshold inclusive
+detected rush · R03 all or nothing
+detected los · R07 towers change aim, boundaries matter
+detected bridge · R04 sound sources and range
+detected search time · R06 investigate, turn twice, return, resume
+detected occupied · R05 shortest path tie, do not swap or stack
+detected exposure · R08 multiple eyes, one mark; three marks ends run
+detected intermediate · R08 before and after, including intermediate tile
+detected advance · R08 before and after, including intermediate tile
+detected one step late · R09 gate, repeated seal, order and deadline
+detected win first · R09 seen or caught beats delivery on deadline
+detected gate · R09 gate, repeated seal, order and deadline
+detected bird · R04 sound sources and range
+detected undo · R10–R12 complete route, reverse and deterministic replay 1
+OK 15/15 deliberate faults detected by assertions
+
+> python -B -u tests/browser.py
+Python 3.12.10 Playwright 1.52.0 Windows AMD64
+Chromium 159.0.8154.112 offline
+OK responsive playfield + manual · 19 viewports
+OK blocked actions, caught, seen, late, undo, replay, reset
+OK touch preview, confirm, undo, reset
+Case keyboard 1440 900
+keyboard level 1 commands 13 stars 3 PASS
+keyboard level 2 commands 20 stars 3 PASS
+keyboard level 3 commands 37 stars 3 PASS
+keyboard level 4 commands 45 stars 3 PASS
+UI keyboard four levels 115 beats PASS
+Case touch 390 844
+touch level 1 commands 13 stars 3 PASS
+touch level 2 commands 20 stars 3 PASS
+touch level 3 commands 37 stars 3 PASS
+touch level 4 commands 45 stars 3 PASS
+UI touch four levels 115 beats PASS
+Case flat 375 812
+touch level 1 commands 13 stars 3 PASS
+touch level 2 commands 20 stars 3 PASS
+touch level 3 commands 37 stars 3 PASS
+touch level 4 commands 45 stars 3 PASS
+UI touch four levels 115 beats PASS
+OK all
